@@ -17,7 +17,7 @@ export default function Hero() {
         </div>
 
         <a
-          href="/cv-maria-jose-moretti.pdf"
+          href="/CV MARÍA JOSÉ MORETTI.pdf"
           target="_blank"
           rel="noopener noreferrer"
           className="px-3 py-1 bg-green-600 text-white text-xs rounded-md hover:bg-gray-800 transition"
